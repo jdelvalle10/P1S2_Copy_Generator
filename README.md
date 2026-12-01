@@ -33,7 +33,7 @@ flowchart TB
     S9b["9b. Pinned photograph:<br/>distance to every original<br/><b>P1S3b</b>"]
     S8 --> S9 --> S10 --> S9b
   end
-  subgraph D["D. Phase 1, all 2,000 originals"]
+  subgraph D["D. Analysis P1: error curves, all 2,000 originals"]
     direction LR
     S11["11. Describe distributions<br/>and the axis ceiling<br/><b>P1S4</b>"]
     S12["12. Separation P0<br/>Wilcoxon, AUC<br/><b>P1S4</b>"]
@@ -42,7 +42,7 @@ flowchart TB
     S15["15. Cell check<br/><b>P1S4</b>"]
     S11 --> S12 --> S13 --> S14 --> S15
   end
-  subgraph E["E. Phase 2, all 2,000 originals"]
+  subgraph E["E. Analysis P2: hash comparison, all 2,000 originals"]
     direction LR
     S16["16. Held-out validation<br/><i>not used for now</i>"]
     S17["17. Sweep 2,145<br/>threshold pairs"]
@@ -66,7 +66,7 @@ flowchart TB
   class S16,S17,S18,S19,S20,S21 pending
 ```
 
-**Dark blue:** this repository (P1S2), protocol steps 4–7. **Light blue:** the other finished scripts (P1S1 · P1S1_COCO_Dataset_Retriever, step 3; P1S3 · P1S3_Hash_Distances, steps 8–10; P1S3b · P1S3b_Pinned_Reference, step 9b; P1S4 · P1S4_Phase1_Analysis, steps 11–15). **Grey:** protocol documents, not scripts. **Dashed:** scripts not written yet, or steps not used for now.
+**Dark blue:** this repository (P1S2), protocol steps 4–7. **Light blue:** the other finished scripts (P1S1 · P1S1_COCO_Dataset_Retriever, step 3; P1S3 · P1S3_Hash_Distances, steps 8–10; P1S3b · P1S3b_Pinned_Reference, step 9b; P1S4 · P1S4_Analysis_P1_Error_curves, steps 11–15). **Grey:** protocol documents, not scripts. **Dashed:** scripts not written yet, or steps not used for now.
 
 ## Usage
 
