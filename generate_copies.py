@@ -163,7 +163,7 @@ def apply_benign(arr, op, level, rng):
         return out, {"encoded_bytes": len(data)}
     if op == "resize":
         w, h = im.size
-        return np.asarray(im.resize((round(w * level), round(h * level)), Image.BICUBIC)), {}
+        return np.asarray(im.resize((max(1, round(w * level)), max(1, round(h * level))), Image.BICUBIC)), {}
     if op == "brightness":
         return np.asarray(ImageEnhance.Brightness(im).enhance(level)), {}
     if op == "contrast":
